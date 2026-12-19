@@ -26,22 +26,29 @@
 ```text
 .
 ├── project/
-│   ├── app.py                  # Flask-приложение
-│   ├── cart.py                 # Генерация и построение карты Folium
-│   ├── parser.py               # Парсинг данных с myfin.by
-│   ├── repo.py                 # Работа с SQLite и хранилищем данных
-│   ├── update_data.py          # Обновление и загрузка данных
-│   ├── models_back.py          # Доменные модели и enum
-│   ├── models_front.py         # Модели фронтенда/базы
-│   ├── logs.py                 # Логирование
-│   ├── requirements.txt         # Зависимости проекта
-│   ├── static/                 # CSS/JS/ассеты
-│   ├── templates/              # HTML-шаблоны
-│   ├── instance/               # SQLite-данные (создается автоматически)
-│   ├── data_damp.txt           # Файл отметки даты обновления
-│   ├── test_db.py              # Проверки БД
-│   ├── test_simple.py          # Простые тесты
-│   └── bot.py                  # Дополнительный функционал/бот
+│   ├── app.py
+│   ├── cart.py
+│   ├── parser.py
+│   ├── repo.py
+│   ├── update_data.py
+│   ├── models_back.py
+│   ├── models_front.py
+│   ├── logs.py
+│   ├── requirements.txt
+│   ├── static/
+│       ├──
+│       ├──
+│       ├──
+│   ├── templates/
+│       ├──
+│       ├──
+│       ├──
+│   ├── instance/
+│       ├──
+│   ├── data_damp.txt
+│   ├── test_db.py
+│   ├── test_simple.py
+│   └── bot.py
 ├── Text/
 │   ├── курсач текст.docx
 │   └── защита курсача.pptx
@@ -141,8 +148,8 @@ http://127.0.0.1:5000/dashboard
 
 ## Авторы
 
-* Kirpich-12
 * LittleAngel4ever
+* Kirpich-12
 
 ## Ссылка на репозиторий
 
