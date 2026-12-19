@@ -36,15 +36,21 @@
 │   ├── logs.py
 │   ├── requirements.txt
 │   ├── static/
-│       ├──
-│       ├──
-│       ├──
+│       ├── assets/
+│           ├── cat-okak.jpeg
+│           ├── mail-icon.svg
+│           ├── telegram-icon.svg
+│           ├── twitter-icon.svg
+│       ├── css/
+│           ├── 403.css
+│           ├── 404.css
+│           ├── main.css
+│       ├── js/
+│           ├── main.js
 │   ├── templates/
-│       ├──
-│       ├──
-│       ├──
-│   ├── instance/
-│       ├──
+│       ├── 403.html
+│       ├── 404.html
+│       ├── main.html
 │   ├── data_damp.txt
 │   ├── test_db.py
 │   ├── test_simple.py
